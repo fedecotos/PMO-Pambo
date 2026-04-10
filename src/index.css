@@ -1,0 +1,35 @@
+:root {
+  --forest: #004D3D;
+  --forest-light: #006B54;
+  --forest-dark: #003A2E;
+  --emerald: #00A878;
+  --emerald-light: #00C98D;
+  --sand: #F5F1EC;
+  --sand-dark: #E5DDD4;
+  --cream: #FDFBF8;
+  --charcoal: #1C1C28;
+  --slate: #50506A;
+  --muted: #94949F;
+  --warning: #D4922A;
+  --danger: #C94444;
+  --success: #00A878;
+  --info: #3A7BD5;
+  --white: #FFFFFF;
+  --font: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; width: 100%; overflow: hidden; }
+body {
+  font-family: var(--font);
+  color: var(--charcoal);
+  background: var(--sand);
+  -webkit-font-smoothing: antialiased;
+}
+input, textarea, button, select { font-family: inherit; }
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--sand-dark); border-radius: 3px; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+@keyframes slideIn { from { transform:translateX(100%); } to { transform:translateX(0); } }
+@keyframes spin { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }

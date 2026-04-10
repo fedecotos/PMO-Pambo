@@ -1,0 +1,27 @@
+{
+  "name": "apm-assistant",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-Powered Assistant Project Manager for Perficient Consulting",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "lucide-react": "^0.441.0",
+    "recharts": "^2.12.7",
+    "pdfjs-dist": "^4.4.168",
+    "mammoth": "^1.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
